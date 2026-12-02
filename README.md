@@ -66,36 +66,42 @@
 
 <div align="center">
 
-<!-- 统计卡 + 常用语言卡（深浅主题自适应） -->
+<!-- 个人总览 & 贡献走势图（GitHub Actions 每日自托管生成，稳定零挂图，深浅自适应） -->
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=wuyan-duan&show_icons=true&include_all_commits=true&count_private=true&title_color=38BDF8&icon_color=F472B6&text_color=E2E8F0&bg_color=0D1117&border_color=30363D&border_radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=wuyan-duan&show_icons=true&include_all_commits=true&count_private=true&title_color=0284C7&icon_color=F472B6&text_color=1E293B&bg_color=FFFFFF&border_color=E2E8F0&border_radius=12" />
-    <img height="168" src="https://github-readme-stats.vercel.app/api?username=wuyan-duan&show_icons=true&include_all_commits=true&count_private=true&title_color=38BDF8&icon_color=F472B6&text_color=E2E8F0&bg_color=0D1117&border_color=30363D&border_radius=12" alt="段无言的 GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/nord_bright/0-profile-details.svg" />
+    <img width="96%" src="./profile-summary-card-output/nord_bright/0-profile-details.svg" alt="段无言的 Profile Details" />
+  </picture>
+</p>
+
+<!-- 统计卡 + 活跃时段分布（UTC+8） -->
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/3-stats.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/nord_bright/3-stats.svg" />
+    <img width="47%" src="./profile-summary-card-output/nord_bright/3-stats.svg" alt="GitHub Stats" />
   </picture>
   &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=wuyan-duan&layout=compact&langs_count=6&title_color=38BDF8&text_color=E2E8F0&bg_color=0D1117&border_color=30363D&border_radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=wuyan-duan&layout=compact&langs_count=6&title_color=0284C7&text_color=1E293B&bg_color=FFFFFF&border_color=E2E8F0&border_radius=12" />
-    <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wuyan-duan&layout=compact&langs_count=6&title_color=38BDF8&text_color=E2E8F0&bg_color=0D1117&border_color=30363D&border_radius=12" alt="Top Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/4-productive-time.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/nord_bright/4-productive-time.svg" />
+    <img width="47%" src="./profile-summary-card-output/nord_bright/4-productive-time.svg" alt="Productive Time (UTC+8)" />
   </picture>
 </p>
 
-<!-- 连续提交 Streak 卡片 -->
+<!-- 常用语言分布 + 连续提交 Streak -->
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=wuyan-duan&background=0D1117&border=30363D&stroke=30363D&ring=38BDF8&fire=F472B6&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&border_radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=wuyan-duan&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=0284C7&fire=F472B6&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0284C7&sideLabels=475569&dates=64748B&border_radius=12" />
-    <img src="https://streak-stats.demolab.com?user=wuyan-duan&background=0D1117&border=30363D&stroke=30363D&ring=38BDF8&fire=F472B6&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&border_radius=12" alt="GitHub Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/nord_bright/1-repos-per-language.svg" />
+    <img height="175" src="./profile-summary-card-output/nord_bright/1-repos-per-language.svg" alt="Repos per Language" />
   </picture>
-</p>
-
-<!-- 活跃贡献折线图 -->
-<p>
+  &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=wuyan-duan&bg_color=0D1117&color=94A3B8&line=38BDF8&point=F472B6&area=true&area_color=38BDF8&hide_border=false&radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=wuyan-duan&bg_color=FFFFFF&color=334155&line=0284C7&point=F472B6&area=true&area_color=7DD3FC&hide_border=false&radius=12" />
-    <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=wuyan-duan&bg_color=0D1117&color=94A3B8&line=38BDF8&point=F472B6&area=true&area_color=38BDF8&hide_border=false&radius=12" alt="Contribution Activity Graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=wuyan-duan&background=1A1B27&border=30363D&stroke=30363D&ring=38BDF8&fire=F472B6&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&border_radius=10" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=wuyan-duan&background=ECEFF4&border=D8DEE9&stroke=D8DEE9&ring=0284C7&fire=F472B6&currStreakNum=2E3440&sideNums=2E3440&currStreakLabel=0284C7&sideLabels=4C566A&dates=4C566A&border_radius=10" />
+    <img height="175" src="https://streak-stats.demolab.com?user=wuyan-duan&background=ECEFF4&border=D8DEE9&stroke=D8DEE9&ring=0284C7&fire=F472B6&currStreakNum=2E3440&sideNums=2E3440&currStreakLabel=0284C7&sideLabels=4C566A&dates=4C566A&border_radius=10" alt="GitHub Streak" />
   </picture>
 </p>
 
@@ -115,17 +121,13 @@
 
 ---
 
-## 🐾 Featured Repositories · 关注与探索
+## 🐾 Focus & Repositories · 探索方向与仓库
 
-<div align="center">
-  <a href="https://github.com/wuyan-duan/LLMForEverybody">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=wuyan-duan&repo=LLMForEverybody&title_color=38BDF8&icon_color=F472B6&text_color=94A3B8&bg_color=0D1117&border_color=30363D&border_radius=12" alt="LLMForEverybody" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/wuyan-duan/ParallelSpeculativeDecoding">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=wuyan-duan&repo=ParallelSpeculativeDecoding&title_color=38BDF8&icon_color=F472B6&text_color=94A3B8&bg_color=0D1117&border_color=30363D&border_radius=12" alt="ParallelSpeculativeDecoding" />
-  </a>
-</div>
+| 仓库 / 方向 | 简介 | 关键词 |
+| :--- | :--- | :--- |
+| [**LLMForEverybody**](https://github.com/wuyan-duan/LLMForEverybody) | 面向所有人的大模型知识与实战笔记整理 | `LLM` · `Jupyter` |
+| [**ParallelSpeculativeDecoding**](https://github.com/wuyan-duan/ParallelSpeculativeDecoding) | PEARL：自适应草稿长度并行投机解码研究 | `Speculative Decoding` · `Python` |
+| [**wuyan-duan**](https://github.com/wuyan-duan/wuyan-duan) | 个人主页自动化看板（海蓝贪吃蛇 + 数据卡片 Actions） | `GitHub Actions` · `Profile` |
 
 ---
 
