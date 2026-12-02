@@ -66,43 +66,23 @@
 
 <div align="center">
 
-<!-- 个人总览 & 贡献走势图（GitHub Actions 每日自托管生成，稳定零挂图，深浅自适应） -->
+<!-- 个人总览 & 贡献走势图（GitHub Actions 每日自托管生成，零挂图） -->
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/nord_bright/0-profile-details.svg" />
-    <img width="96%" src="./profile-summary-card-output/nord_bright/0-profile-details.svg" alt="段无言的 Profile Details" />
-  </picture>
+  <img width="96%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="段无言的 Profile Details" />
 </p>
 
 <!-- 统计卡 + 活跃时段分布（UTC+8） -->
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/3-stats.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/nord_bright/3-stats.svg" />
-    <img width="47%" src="./profile-summary-card-output/nord_bright/3-stats.svg" alt="GitHub Stats" />
-  </picture>
+  <img width="47%" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" />
   &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/4-productive-time.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/nord_bright/4-productive-time.svg" />
-    <img width="47%" src="./profile-summary-card-output/nord_bright/4-productive-time.svg" alt="Productive Time (UTC+8)" />
-  </picture>
+  <img width="47%" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive Time (UTC+8)" />
 </p>
 
 <!-- 常用语言分布 + 连续提交 Streak -->
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/nord_bright/1-repos-per-language.svg" />
-    <img height="175" src="./profile-summary-card-output/nord_bright/1-repos-per-language.svg" alt="Repos per Language" />
-  </picture>
+  <img height="175" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per Language" />
   &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=wuyan-duan&background=1A1B27&border=30363D&stroke=30363D&ring=38BDF8&fire=F472B6&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&border_radius=10" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=wuyan-duan&background=ECEFF4&border=D8DEE9&stroke=D8DEE9&ring=0284C7&fire=F472B6&currStreakNum=2E3440&sideNums=2E3440&currStreakLabel=0284C7&sideLabels=4C566A&dates=4C566A&border_radius=10" />
-    <img height="175" src="https://streak-stats.demolab.com?user=wuyan-duan&background=ECEFF4&border=D8DEE9&stroke=D8DEE9&ring=0284C7&fire=F472B6&currStreakNum=2E3440&sideNums=2E3440&currStreakLabel=0284C7&sideLabels=4C566A&dates=4C566A&border_radius=10" alt="GitHub Streak" />
-  </picture>
+  <img height="175" src="https://streak-stats.demolab.com?user=wuyan-duan&background=1A1B27&border=30363D&stroke=30363D&ring=70A5FD&fire=BF91F3&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=A9B1D6&border_radius=8" alt="GitHub Streak" />
 </p>
 
 </div>
