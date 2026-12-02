@@ -39,8 +39,6 @@
       <ul>
         <li>🎓 <strong>浙江大学（ZJU）软件工程</strong>专业在读学生</li>
         <li>🔭 目前专注探索 <strong>大语言模型（LLM）</strong>、<strong>投机解码（Speculative Decoding）</strong> 与 <strong>AI Agent</strong> 工作流</li>
-        <li>💡 相信好代码和好架构一样重要，也相信写不出 Bug-free 代码的时候——<strong>事已至此，先吃饭吧</strong></li>
-        <li>🐱 喜欢二次元（败犬女主忠实观众）、可爱小动物和一切提升效率的开发者工具</li>
         <li>📫 联系我：<a href="mailto:wuyan_duan@zju.edu.cn"><code>wuyan_duan@zju.edu.cn</code></a></li>
       </ul>
     </td>
@@ -49,16 +47,6 @@
     </td>
   </tr>
 </table>
-
----
-
-## 🛠️ Tech Stack · 技术栈
-
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,cpp,ts,js,pytorch,linux,docker,git,github,vscode&perline=10" alt="Tech Stack" />
-  </a>
-</div>
 
 ---
 
